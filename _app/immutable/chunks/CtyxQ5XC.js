@@ -1,0 +1,1 @@
+import{W as y,I as o,X as _,h as t,u as g,C as p,l as a,Y as i,o as d,k as m}from"./wtyn32iS.js";function E(n,r){let s=null,f=t;var l;if(t){s=m;for(var e=g(document.head);e!==null&&(e.nodeType!==p||e.data!==n);)e=a(e);if(e===null)i(!1);else{var u=a(e);e.remove(),d(u)}}t||(l=document.head.appendChild(y()));try{o(()=>r(l),_)}finally{f&&(i(!0),d(s))}}export{E as h};

@@ -1,0 +1,1 @@
+function n(){try{return!window.localStorage}catch{return!0}}const o=n();if(o){const t=new Map;Object.defineProperty(window,"localStorage",{value:{get length(){return t.size},key:e=>[...t.keys()][e]??null,getItem:e=>t.get(String(e))??null,setItem:(e,r)=>{t.set(String(e),String(r))},removeItem:e=>{t.delete(String(e))},clear:()=>t.clear()},configurable:!0})}export{o as b};

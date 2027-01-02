@@ -1,0 +1,1 @@
+import"../chunks/DsnmJJEf.js";import{p as t,c as r,v as a,$ as m}from"../chunks/wtyn32iS.js";import{h as p}from"../chunks/CtyxQ5XC.js";import{A as s}from"../chunks/B3S92Ntr.js";import{b as i}from"../chunks/BVOD7bWI.js";function $(e,o){t(o,!0),i.rememberView("agents"),p("2504y",n=>{a(()=>{m.title="Agents · cutie"})}),s(e,{}),r()}export{$ as component};

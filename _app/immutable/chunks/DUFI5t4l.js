@@ -1,0 +1,1 @@
+const c=["todo","active","done","cancelled"],o=[0,1,2,3];class n extends Error{constructor(t,e,r,a){super(e),this.code=t,this.hint=r,this.extra=a}code;hint;extra}const i=s=>{const t=s.name.replace(/_/g," ");return t.charAt(0).toUpperCase()+t.slice(1)};export{n as A,c as C,o as P,i as s};
